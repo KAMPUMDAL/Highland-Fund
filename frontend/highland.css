@@ -1,0 +1,221 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: #0f1115;
+    color: #e8e8e8;
+}
+
+header {
+    background-color: #1a1d24;
+    padding: 24px 32px;
+    border-bottom: 1px solid #2a2d35;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    padding: 32px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.left-section {
+    flex: 2;
+    min-width: 320px;
+}
+
+.right-section {
+    flex: 1;
+    min-width: 260px;
+}
+
+.card {
+    background-color: #1a1d24;
+    border: 1px solid #2a2d35;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.goal-info {
+    margin-bottom: 16px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 0.95rem;
+}
+
+.info-row .label {
+    color: #9aa0a8;
+}
+
+.info-row .value {
+    font-weight: 600;
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 14px;
+    background-color: #2a2d35;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #4caf50, #81c784);
+    transition: width 0.4s ease;
+}
+
+.rendering-funded-amount {
+    margin: 0 0 20px 0;
+    font-size: 0.95rem;
+    color: #c5c9d0;
+}
+
+.fund-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.fund-controls input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #333743;
+    background-color: #0f1115;
+    color: #e8e8e8;
+    font-size: 0.95rem;
+}
+
+.fund-controls button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4caf50;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.fund-controls button:hover {
+    background-color: #43a047;
+}
+
+.withdraw-section {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #2a2d35;
+    display: none;
+}
+
+.withdraw-section h4 {
+    margin: 0 0 12px 0;
+    color: #9aa0a8;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.withdraw-section .fund-controls button {
+    background-color: #e57373;
+}
+
+.withdraw-section .fund-controls button:hover {
+    background-color: #ef5350;
+}
+
+.right-section h3 {
+    margin: 0 0 16px 0;
+    font-size: 1.1rem;
+}
+
+.donor-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.donor-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+    background-color: #0f1115;
+    border: 1px solid #2a2d35;
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
+
+.donor-list .donor-address {
+    color: #c5c9d0;
+    font-family: monospace;
+}
+
+.donor-list .donor-amount {
+    font-weight: 600;
+    color: #81c784;
+}
+
+.donor-list .empty-state {
+    justify-content: center;
+    color: #6a6f78;
+    font-style: italic;
+}
+.logo-icon {
+    color: #4caf50;
+    font-size: 1.7rem;
+}
+header {
+    background-color: #1a1d24;
+    padding: 24px 32px;
+    border-bottom: 1px solid #2a2d35;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.logo-icon {
+    color: #4caf50;
+    font-size: 1.4rem;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.logo-accent {
+    color: #4caf50;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #9aa0a8;
+}
