@@ -1,0 +1,8 @@
+.env
+broadcast/
+cache/
+out/
+contract/broadcast/
+contract/lib/
+contract/cache/
+contract/out/
